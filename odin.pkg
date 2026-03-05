@@ -1,0 +1,8 @@
+{
+	"name": "my_project",
+	"version": "1.0.0",
+	"dependencies": {
+		"github.com/user/repo": "main",
+		"github.com/laytan/odin-http": "main"
+	}
+}
